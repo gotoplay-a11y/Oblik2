@@ -1,0 +1,6 @@
+{
+  "name": "Облік годин",
+  "description": "Мобільний додаток для відстеження відпрацьованих годин, перерв і заробітку в чеських кронах з експортом у CSV, світлою та темною темами.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
